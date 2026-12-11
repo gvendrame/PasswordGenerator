@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="913.0" prefWidth="420.0" stylesheets="@../../css/character-selection-style.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.passwordgenerator.CharacterSelectionController">
+   <children>
+      <HBox prefHeight="875.0" prefWidth="420.0">
+         <children>
+            <VBox prefHeight="200.0" prefWidth="100.0" styleClass="fieldset-box">
+               <children>
+                  <Label fx:id="lblSymbols" styleClass="fieldset-legend" text="Simboli" />
+                  <CheckBox fx:id="chkSelectAllSymbols" mnemonicParsing="false" onAction="#onSelectAllSymbols" text="Tutti">
+                     <padding>
+                        <Insets bottom="10.0" />
+                     </padding></CheckBox>
+                  <ListView fx:id="lsvSymbols" prefHeight="780.0" prefWidth="64.0" />
+               </children>
+               <padding>
+                  <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+               </padding></VBox>
+            <VBox layoutX="20.0" layoutY="20.0" prefHeight="200.0" prefWidth="100.0" styleClass="fieldset-box">
+               <children>
+                  <Label fx:id="lblUppers" styleClass="fieldset-legend" text="Maiuscole" />
+                  <CheckBox fx:id="chkSelectAllUppers" mnemonicParsing="false" onAction="#onSelectAllUppers" text="Tutti">
+                     <padding>
+                        <Insets bottom="10.0" />
+                     </padding>
+                  </CheckBox>
+                  <ListView fx:id="lsvUppers" prefHeight="780.0" prefWidth="64.0" />
+               </children>
+               <padding>
+                  <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+               </padding>
+            </VBox>
+            <VBox layoutX="120.0" layoutY="20.0" prefHeight="200.0" prefWidth="100.0" styleClass="fieldset-box">
+               <children>
+                  <Label fx:id="lblLowers" styleClass="fieldset-legend" text="Minuscole" />
+                  <CheckBox fx:id="chkSelectAllLowers" mnemonicParsing="false" onAction="#onSelectAllLowers" text="Tutti">
+                     <padding>
+                        <Insets bottom="10.0" />
+                     </padding>
+                  </CheckBox>
+                  <ListView fx:id="lsvLowers" prefHeight="780.0" prefWidth="64.0" />
+               </children>
+               <padding>
+                  <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+               </padding>
+            </VBox>
+            <VBox layoutX="220.0" layoutY="20.0" prefHeight="200.0" prefWidth="100.0" styleClass="fieldset-box">
+               <children>
+                  <Label fx:id="lblNumbers" styleClass="fieldset-legend" text="Numeri" />
+                  <CheckBox fx:id="chkSelectAllNumbers" mnemonicParsing="false" onAction="#onSelectAllNumbers" text="Tutti">
+                     <padding>
+                        <Insets bottom="10.0" />
+                     </padding>
+                  </CheckBox>
+                  <ListView fx:id="lsvNumbers" prefHeight="780.0" prefWidth="64.0" />
+               </children>
+               <padding>
+                  <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+               </padding>
+            </VBox>
+         </children>
+         <padding>
+            <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+         </padding>
+      </HBox>
+      <AnchorPane prefHeight="35.0" prefWidth="200.0">
+         <children>
+            <Button fx:id="btnSaveCharacterSet" alignment="CENTER" mnemonicParsing="false" onAction="#onSaveCharacterSet" prefHeight="28.0" prefWidth="183.0" text="Salva" AnchorPane.leftAnchor="117.0" AnchorPane.rightAnchor="118.0" />
+         </children>
+      </AnchorPane>
+   </children>
+</VBox>

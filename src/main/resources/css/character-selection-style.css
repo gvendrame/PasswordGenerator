@@ -1,0 +1,15 @@
+.fieldset-box {
+    -fx-border-color: #b0b0b0;
+    -fx-border-width: 1px;
+    -fx-border-radius: 5px;
+    -fx-padding: 15 15 15 15;
+    -fx-background-color: #f4f4f4; /* Deve coincidere con lo sfondo della finestra */
+}
+
+.fieldset-legend {
+    -fx-background-color: #f4f4f4; /* Copre la linea del bordo dietro al testo */
+    -fx-padding: 0 5 0 5;
+    -fx-translate-y: -23; /* Sposta l'etichetta esattamente sopra il bordo superiore */
+    -fx-font-weight: bold;
+    -fx-text-fill: #333333;
+}
